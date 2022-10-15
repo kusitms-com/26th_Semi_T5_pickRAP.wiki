@@ -1,4 +1,3 @@
-# 🖇 OH!ttention~ 팀문화
 ## Mind Set
 
 ```#성장```
